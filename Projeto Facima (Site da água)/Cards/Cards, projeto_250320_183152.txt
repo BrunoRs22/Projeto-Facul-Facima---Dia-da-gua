@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Participantes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            max-width: 350px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .titulo {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .lista-participantes {
+            max-height: 300px; /* Limita a altura e adiciona rolagem */
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+
+        .participante {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .participante img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .participante p {
+            font-size: 16px;
+            margin: 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="titulo">Participantes</div>
+        
+        <div class="lista-participantes">
+            <div class="participante">
+                <img src="https://via.placeholder.com/40" alt="Foto">
+                <p>Nome do Participante</p>
+            </div>
+            <div class="participante">
+                <img src="https://via.placeholder.com/40" alt="Foto">
+                <p>Nome do Participante</p>
+            </div>
+            <div class="participante">
+                <img src="https://via.placeholder.com/40" alt="Foto">
+                <p>Nome do Participante</p>
+            </div>
+            <div class="participante">
+                <img src="https://via.placeholder.com/40" alt="Foto">
+                <p>Nome do Participante</p>
+            </div>
+            <div class="participante">
+                <img src="https://via.placeholder.com/40" alt="Foto">
+                <p>Nome do Participante</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosidade sobre a Água</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        #curiosidadeCard {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+        }
+
+        #curiosidadeTexto {
+            font-size: 18px;
+            margin: 20px 0;
+        }
+
+        button {
+            background-color: #00aaff;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #0088cc;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="curiosidadeCard">
+        <h2>Curiosidade sobre a Água</h2>
+        <p id="curiosidadeTexto">Clique abaixo para descobrir uma curiosidade!</p>
+        <button onclick="mostrarCuriosidade()">Descobrir</button>
+    </div>
+
+    <script>
+        const curiosidades = [
+            "Aproximadamente 70% do nosso corpo é composto por água.",
+            "Uma torneira pingando pode desperdiçar até 46 litros de água por dia.",
+            "Cerca de 2,1 bilhões de pessoas no mundo não têm acesso a água potável em casa.",
+            "A água cobre cerca de 71% da superfície da Terra, mas apenas 2,5% dela é doce.",
+            "Para produzir 1 kg de carne bovina, são necessários aproximadamente 15.000 litros de água.",
+            "Os oceanos contêm cerca de 97% de toda a água do planeta, tornando a água salgada imprópria para o consumo direto.",
+            "O ser humano pode sobreviver semanas sem comida, mas apenas alguns dias sem água.",
+            "As geleiras e calotas polares armazenam cerca de 68% da água doce do mundo.",
+            "Cerca de 20% da água doce do mundo está localizada no Brasil, principalmente na Amazônia."
+        ];
+
+        function mostrarCuriosidade() {
+            let indice = Math.floor(Math.random() * curiosidades.length);
+            document.getElementById("curiosidadeTexto").innerText = curiosidades[indice];
+        }
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações sobre a Água</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 300px;
+            box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+        }
+
+        .card h2 {
+            color: #00aaff;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Informações sobre a Água</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>Dicas para Economizar Água</h2>
+            <p>- Feche a torneira ao escovar os dentes.<br>
+               - Tome banhos mais curtos.<br>
+               - Use baldes em vez de mangueiras para lavar o carro.<br>
+               - Reaproveite a água da máquina de lavar.</p>
+        </div>
+
+        <div class="card">
+            <h2>Você sabia?</h2>
+            <p>A cada minuto, cerca de <b>1 milhão de garrafas plásticas</b> são vendidas no mundo, poluindo oceanos.</p>
+        </div>
+
+        <div class="card">
+            <h2>Frase Inspiradora</h2>
+            <p><i>"Se houver magia neste planeta, ela está contida na água."</i><br>— Loren Eiseley</p>
+        </div>
+
+        <div class="card">
+            <h2>Importância da Água para o Corpo</h2>
+            <p>- Regula a temperatura corporal.<br>
+               - Transporta nutrientes e oxigênio.<br>
+               - Auxilia na digestão e funcionamento dos rins.<br>
+               - Mantém a pele saudável.</p>
+        </div>
+
+        <div class="card">
+            <h2>A Crise da Água no Mundo</h2>
+            <p>- 1 em cada 3 pessoas não tem acesso a água potável.<br>
+               - 2 bilhões de pessoas vivem em áreas com escassez severa de água.<br>
+               - Até 2050, quase metade da população mundial pode sofrer com a falta de água.</p>
+        </div>
+    </div>
+
+</body>
+</html>
